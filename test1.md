@@ -1,1 +1,0 @@
-<b>TEST_ROBOT7</b>
