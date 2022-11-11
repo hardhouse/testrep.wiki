@@ -1,1 +1,1 @@
-<b>TEST_ROBOT8</b>
+<b>TEST_ROBOT</b>
